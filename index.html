@@ -644,6 +644,21 @@ footer{background:var(--FD);padding:56px 0 32px;text-align:center}
   html[data-part="programme"] .process-video-stage{margin:-12px 0 18px}
 }
 @media(max-width:350px){.hero-actions{grid-template-columns:1fr}}
+.hero-team .team-zoom{transform:none}
+@media(min-width:768px){
+  .hero-team{max-width:1120px}
+  .hero-team .team-zoom{width:94%;margin-left:9%}
+  .hero-team .hcard-dr{left:39%;right:auto;top:auto;bottom:100%;min-width:0;width:max-content;max-width:58%;padding:10px 14px}
+  .hero-team .hcard-dr .dr-name{font-size:clamp(14px,1.4vw,21px)}
+  .hero-team .hcard-rd{left:auto;right:10%;top:auto;bottom:16%}
+}
+@media(min-width:768px) and (max-width:900px){.hero-team{width:62%}}
+@media(max-width:767px){
+  .hero-team{height:auto;padding-top:54px}
+  .hero-team .team-zoom{width:145%;left:-14%}
+  .hero-team .hcard-dr,.hero-team .hcard-rd{bottom:10px;max-width:46%;padding:6px 8px}
+  .hero-team .hcard-dr{top:0;bottom:auto;left:24%;max-width:72%}
+}
 </style>
 </head>
 <body>
@@ -694,7 +709,7 @@ footer{background:var(--FD);padding:56px 0 32px;text-align:center}
   <!-- 人物照（右側，白底 multiply 融入背景） -->
   <div class="hero-team">
     <div class="team-zoom">
-      <img width="1400" height="649" data-src="./team-hero.webp" fetchpriority="high" decoding="async" alt="宋晏仁醫師與 Cofit 營養師團隊">
+      <img width="1400" height="649" data-src="./team-hero-three.png" fetchpriority="high" decoding="async" alt="宋晏仁醫生與兩位 Cofit 營養師">
     </div>
 
     <div class="hcard-dr">
